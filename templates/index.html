@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AgriShift — AI Crop Recommendation System</title>
-    <!-- Google Fonts -->
+    <!-- Google Fo nts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -21,11 +21,13 @@
             <div class="brand">
                 <span class="brand-icon">🌱</span>
                 <div>
-                    <h1><span data-i18n="brand_name">AgriShift</span> <span class="badge-ai" data-i18n="brand_badge">AI Advisor</span></h1>
-                    <p class="tagline" data-i18n="brand_tagline">Market-Aware & Soil-Specific Crop Optimization System</p>
+                    <h1><span data-i18n="brand_name">AgriShift</span> <span class="badge-ai" data-i18n="brand_badge">AI
+                            Advisor</span></h1>
+                    <p class="tagline" data-i18n="brand_tagline">Market-Aware & Soil-Specific Crop Optimization System
+                    </p>
                 </div>
             </div>
-            
+
             <div class="header-actions">
                 <!-- Multi-Language Selector Toggle -->
                 <div class="lang-switch-wrapper">
@@ -41,10 +43,12 @@
 
                 {% if session.get('user_id') %}
                 <div class="user-nav-profile">
-                    <button type="button" class="btn-farm-profile-toggle" id="openFarmProfileBtn" onclick="toggleFarmProfileModal()" title="Manage My Farm Profile">
+                    <button type="button" class="btn-farm-profile-toggle" id="openFarmProfileBtn"
+                        onclick="toggleFarmProfileModal()" title="Manage My Farm Profile">
                         <span>🚜</span> <span class="nav-btn-text">Farm Profile</span>
                     </button>
-                    <button type="button" class="btn-history-toggle" id="openHistoryBtn" onclick="toggleHistoryDrawer()" title="View Saved Forecasts">
+                    <button type="button" class="btn-history-toggle" id="openHistoryBtn" onclick="toggleHistoryDrawer()"
+                        title="View Saved Forecasts">
                         <span>📋</span> <span class="nav-btn-text">History</span>
                     </button>
                     <div class="user-info-pill">
@@ -66,7 +70,8 @@
                 <div class="header-status">
                     <div class="status-indicator">
                         <span class="status-dot"></span>
-                        <span class="status-text" data-i18n="header_status">WeatherAPI & Karnataka Soil Model Active</span>
+                        <span class="status-text" data-i18n="header_status">WeatherAPI & Karnataka Soil Model
+                            Active</span>
                     </div>
                 </div>
             </div>
@@ -82,18 +87,24 @@
                 <span class="highlight-text" data-i18n="hero_title_highlight">Top 3 Best Crops</span>
                 <span data-i18n="hero_title_suffix">For Your Soil & Land</span>
             </h2>
-            <p data-i18n="hero_desc">Select your Karnataka district and season to auto-fetch soil health and live weather, or customize the
+            <p data-i18n="hero_desc">Select your Karnataka district and season to auto-fetch soil health and live
+                weather, or customize the
                 parameters manually to receive your personalized crop recommendations.</p>
         </section>
 
         <!-- Quick District Presets -->
         <div class="preset-bar">
             <span class="preset-label" data-i18n="preset_label">Quick Presets:</span>
-            <button class="preset-chip" onclick="applyPreset('DHARWAD', 'Kharif')" data-i18n="preset_dharwad">📍 Dharwad (Kharif)</button>
-            <button class="preset-chip" onclick="applyPreset('BELAGAVI', 'Rabi')" data-i18n="preset_belagavi">📍 Belagavi (Rabi)</button>
-            <button class="preset-chip" onclick="applyPreset('MANDYA', 'Kharif')" data-i18n="preset_mandya">📍 Mandya (Sugarcane/Paddy Zone)</button>
-            <button class="preset-chip" onclick="applyPreset('UDUPI', 'Kharif')" data-i18n="preset_udupi">📍 Udupi (Coastal Wet)</button>
-            <button class="preset-chip" onclick="applyPreset('VIJAYAPURA', 'Rabi')" data-i18n="preset_vijayapura">📍 Vijayapura (Dry Jowar Zone)</button>
+            <button class="preset-chip" onclick="applyPreset('DHARWAD', 'Kharif')" data-i18n="preset_dharwad">📍 Dharwad
+                (Kharif)</button>
+            <button class="preset-chip" onclick="applyPreset('BELAGAVI', 'Rabi')" data-i18n="preset_belagavi">📍
+                Belagavi (Rabi)</button>
+            <button class="preset-chip" onclick="applyPreset('MANDYA', 'Kharif')" data-i18n="preset_mandya">📍 Mandya
+                (Sugarcane/Paddy Zone)</button>
+            <button class="preset-chip" onclick="applyPreset('UDUPI', 'Kharif')" data-i18n="preset_udupi">📍 Udupi
+                (Coastal Wet)</button>
+            <button class="preset-chip" onclick="applyPreset('VIJAYAPURA', 'Rabi')" data-i18n="preset_vijayapura">📍
+                Vijayapura (Dry Jowar Zone)</button>
         </div>
 
         <!-- Data Source Mode Selector Banner -->
@@ -104,18 +115,23 @@
                     <h3 data-i18n="source_heading">Select Data Input Source</h3>
                 </div>
                 <div class="source-pills-wrap">
-                    <button type="button" class="source-toggle-btn active" id="srcBtnWeather" onclick="switchDataSourceMode('weather_api')">
+                    <button type="button" class="source-toggle-btn active" id="srcBtnWeather"
+                        onclick="switchDataSourceMode('weather_api')">
                         <span class="source-btn-icon">🌐</span>
                         <div class="source-btn-text">
-                            <span class="source-btn-title" data-i18n="source_weather_title">Regional Weather & Soil Database</span>
-                            <span class="source-btn-sub" data-i18n="source_weather_desc">Live WeatherAPI + Karnataka District Soil Profiles</span>
+                            <span class="source-btn-title" data-i18n="source_weather_title">Regional Weather & Soil
+                                Database</span>
+                            <span class="source-btn-sub" data-i18n="source_weather_desc">Live WeatherAPI + Karnataka
+                                District Soil Profiles</span>
                         </div>
                     </button>
-                    <button type="button" class="source-toggle-btn" id="srcBtnIoT" onclick="switchDataSourceMode('iot_device')">
+                    <button type="button" class="source-toggle-btn" id="srcBtnIoT"
+                        onclick="switchDataSourceMode('iot_device')">
                         <span class="source-btn-icon">📡</span>
                         <div class="source-btn-text">
                             <span class="source-btn-title" data-i18n="source_iot_title">Live IoT Farm Sensors</span>
-                            <span class="source-btn-sub" data-i18n="source_iot_desc">Real-time Node Telemetry (DHT22, Soil Moisture, NPK)</span>
+                            <span class="source-btn-sub" data-i18n="source_iot_desc">Real-time Node Telemetry (DHT22,
+                                Soil Moisture, NPK)</span>
                         </div>
                     </button>
                 </div>
@@ -130,13 +146,16 @@
                                 <span>📡</span> <span data-i18n="label_iot_device">Sensor Node ID:</span>
                             </label>
                             <div class="iot-device-input-wrap">
-                                <input type="text" id="iotDeviceIdInput" class="form-control iot-device-input" placeholder="e.g. AGRI_ESP32_01" value="AGRI_ESP32_01">
+                                <input type="text" id="iotDeviceIdInput" class="form-control iot-device-input"
+                                    placeholder="e.g. AGRI_ESP32_01" value="AGRI_ESP32_01">
                             </div>
                         </div>
 
                         <div class="iot-actions-group">
-                            <button type="button" id="btnSyncIoT" class="btn-primary btn-sync-iot" onclick="syncIoTDataManual()">
-                                <span class="btn-icon">🔄</span> <span id="btnSyncIoTText" data-i18n="btn_sync_iot">Read Live IoT Data</span>
+                            <button type="button" id="btnSyncIoT" class="btn-primary btn-sync-iot"
+                                onclick="syncIoTDataManual()">
+                                <span class="btn-icon">🔄</span> <span id="btnSyncIoTText" data-i18n="btn_sync_iot">Read
+                                    Live IoT Data</span>
                             </button>
                             <label class="auto-sync-toggle" title="Automatically poll IoT device every 10 seconds">
                                 <input type="checkbox" id="autoSyncCheck" onchange="toggleAutoSync(this.checked)">
@@ -243,7 +262,7 @@
 
                 <div class="form-group">
                     <label for="farmAreaInput">
-                        <span data-i18n="label_farm_area">Farm Land Size</span> 
+                        <span data-i18n="label_farm_area">Farm Land Size</span>
                         <span class="unit-tag" data-i18n="unit_hectares">Hectares</span>
                     </label>
                     <div class="input-with-hint">
@@ -254,7 +273,8 @@
                 </div>
 
                 <button type="button" id="btnAutoFetch" class="btn-secondary" onclick="fetchLiveWeatherAndSoil()">
-                    <span class="btn-icon">⚡</span> <span id="btnAutoFetchText" data-i18n="btn_autofetch">Auto-Fetch Live Weather & Soil</span>
+                    <span class="btn-icon">⚡</span> <span id="btnAutoFetchText" data-i18n="btn_autofetch">Auto-Fetch
+                        Live Weather & Soil</span>
                 </button>
                 <div id="liveWeatherStatus" class="weather-status-box hidden">
                     <div class="weather-status-header">
@@ -277,7 +297,8 @@
                 <!-- Nitrogen -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="nitrogenRange"><span data-i18n="label_nitrogen">Nitrogen (N)</span> <span class="unit-tag" data-i18n="unit_kgha">kg/ha</span></label>
+                        <label for="nitrogenRange"><span data-i18n="label_nitrogen">Nitrogen (N)</span> <span
+                                class="unit-tag" data-i18n="unit_kgha">kg/ha</span></label>
                         <input type="number" id="nitrogenNum" class="num-box" min="0" max="150" step="any" value="25.5">
                     </div>
                     <input type="range" id="nitrogenRange" min="0" max="150" step="0.1" value="25.5" class="slider">
@@ -286,7 +307,8 @@
                 <!-- Phosphorus -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="phosphorusRange"><span data-i18n="label_phosphorus">Phosphorus (P)</span> <span class="unit-tag" data-i18n="unit_kgha">kg/ha</span></label>
+                        <label for="phosphorusRange"><span data-i18n="label_phosphorus">Phosphorus (P)</span> <span
+                                class="unit-tag" data-i18n="unit_kgha">kg/ha</span></label>
                         <input type="number" id="phosphorusNum" class="num-box" min="0" max="150" step="any"
                             value="58.2">
                     </div>
@@ -296,7 +318,8 @@
                 <!-- Potassium -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="potassiumRange"><span data-i18n="label_potassium">Potassium (K)</span> <span class="unit-tag" data-i18n="unit_kgha">kg/ha</span></label>
+                        <label for="potassiumRange"><span data-i18n="label_potassium">Potassium (K)</span> <span
+                                class="unit-tag" data-i18n="unit_kgha">kg/ha</span></label>
                         <input type="number" id="potassiumNum" class="num-box" min="0" max="150" step="any"
                             value="62.4">
                     </div>
@@ -306,7 +329,8 @@
                 <!-- pH -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="phRange"><span data-i18n="label_ph">Soil pH Level</span> <span class="unit-tag">3.5 - 9.5</span></label>
+                        <label for="phRange"><span data-i18n="label_ph">Soil pH Level</span> <span class="unit-tag">3.5
+                                - 9.5</span></label>
                         <input type="number" id="phNum" class="num-box" min="3.5" max="9.5" step="any" value="7.1">
                     </div>
                     <input type="range" id="phRange" min="3.5" max="9.5" step="0.05" value="7.1" class="slider">
@@ -323,7 +347,8 @@
                 <!-- Temperature -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="tempRange"><span data-i18n="label_temperature">Average Temperature</span> <span class="unit-tag" data-i18n="unit_celsius">°C</span></label>
+                        <label for="tempRange"><span data-i18n="label_temperature">Average Temperature</span> <span
+                                class="unit-tag" data-i18n="unit_celsius">°C</span></label>
                         <input type="number" id="tempNum" class="num-box" min="5" max="50" step="any" value="26.5">
                     </div>
                     <input type="range" id="tempRange" min="5" max="50" step="0.1" value="26.5" class="slider">
@@ -332,7 +357,8 @@
                 <!-- Humidity -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="humidityRange"><span data-i18n="label_humidity">Relative Humidity</span> <span class="unit-tag" data-i18n="unit_percent">%</span></label>
+                        <label for="humidityRange"><span data-i18n="label_humidity">Relative Humidity</span> <span
+                                class="unit-tag" data-i18n="unit_percent">%</span></label>
                         <input type="number" id="humidityNum" class="num-box" min="10" max="100" step="any" value="72">
                     </div>
                     <input type="range" id="humidityRange" min="10" max="100" step="1" value="72" class="slider">
@@ -341,7 +367,8 @@
                 <!-- Rainfall -->
                 <div class="slider-group">
                     <div class="slider-label-row">
-                        <label for="rainfallRange"><span data-i18n="label_rainfall">Seasonal Rainfall</span> <span class="unit-tag" data-i18n="unit_mm">mm</span></label>
+                        <label for="rainfallRange"><span data-i18n="label_rainfall">Seasonal Rainfall</span> <span
+                                class="unit-tag" data-i18n="unit_mm">mm</span></label>
                         <input type="number" id="rainfallNum" class="num-box" min="0" max="4500" step="any" value="550">
                     </div>
                     <input type="range" id="rainfallRange" min="0" max="4500" step="1" value="550" class="slider">
@@ -363,15 +390,18 @@
                 <div class="title-top-row">
                     <div class="pipeline-badges">
                         <span class="tag-model tag-m1" data-i18n="badge_model1">🤖 Model 1: Crop Suitability</span>
-                        <span class="tag-model tag-m2" data-i18n="badge_model2">🌾 Model 2: Yield Forecast (XGBoost R²=0.94)</span>
+                        <span class="tag-model tag-m2" data-i18n="badge_model2">🌾 Model 2: Yield Forecast (XGBoost
+                            R²=0.94)</span>
                         <span class="tag-model tag-m3" data-i18n="badge_model3">📈 APMC Mandi Market Economics</span>
                     </div>
                     {% if session.get('user_id') %}
-                    <button type="button" class="btn-save-prediction" id="btnSaveHistory" onclick="saveCurrentPrediction()">
+                    <button type="button" class="btn-save-prediction" id="btnSaveHistory"
+                        onclick="saveCurrentPrediction()">
                         <span id="saveIcon">💾</span> <span id="saveText">Save to My History</span>
                     </button>
                     {% else %}
-                    <a href="/login" class="btn-save-prediction guest-prompt" title="Sign in to save this prediction to your account">
+                    <a href="/login" class="btn-save-prediction guest-prompt"
+                        title="Sign in to save this prediction to your account">
                         <span>💾</span> <span>Sign in to Save Result</span>
                     </a>
                     {% endif %}
@@ -421,7 +451,8 @@
                 </div>
                 <div class="guidance-card">
                     <h4 data-i18n="guidance_water_title">💧 Water & Irrigation Blueprint</h4>
-                    <p id="waterGuidanceText" class="guidance-p" data-i18n="guidance_water_text">Based on your climate profile, ensure proper drainage
+                    <p id="waterGuidanceText" class="guidance-p" data-i18n="guidance_water_text">Based on your climate
+                        profile, ensure proper drainage
                         during heavy showers and drip irrigation during drier cycles.</p>
                 </div>
             </div>
@@ -430,7 +461,8 @@
 
     <!-- Footer -->
     <footer class="app-footer">
-        <p data-i18n="footer_text">AgriShift AI Crop Recommendation System • Trained on Karnataka Agricultural Records & Soil Data</p>
+        <p data-i18n="footer_text">AgriShift AI Crop Recommendation System • Trained on Karnataka Agricultural Records &
+            Soil Data</p>
     </footer>
 
     <!-- Slide-out Prediction History Drawer -->
@@ -475,14 +507,19 @@
                     <div class="form-row-2col">
                         <div class="form-group">
                             <label for="profileLandArea">Land Area Size <span class="req">*</span></label>
-                            <input type="number" id="profileLandArea" step="0.1" min="0.1" max="1000" class="modal-input" placeholder="e.g. 2.5" value="{{ farm_profile.land_area if farm_profile and farm_profile.land_area else '2.0' }}" required>
+                            <input type="number" id="profileLandArea" step="0.1" min="0.1" max="1000"
+                                class="modal-input" placeholder="e.g. 2.5"
+                                value="{{ farm_profile.land_area if farm_profile and farm_profile.land_area else '2.0' }}"
+                                required>
                         </div>
                         <div class="form-group">
                             <label for="profileLandUnit">Unit</label>
                             <div class="select-wrapper">
                                 <select id="profileLandUnit" class="modal-input">
-                                    <option value="Hectares" {% if farm_profile and farm_profile.land_unit == 'Hectares' %}selected{% endif %}>Hectares</option>
-                                    <option value="Acres" {% if farm_profile and farm_profile.land_unit == 'Acres' %}selected{% endif %}>Acres</option>
+                                    <option value="Hectares" {% if farm_profile and farm_profile.land_unit=='Hectares'
+                                        %}selected{% endif %}>Hectares</option>
+                                    <option value="Acres" {% if farm_profile and farm_profile.land_unit=='Acres'
+                                        %}selected{% endif %}>Acres</option>
                                 </select>
                             </div>
                         </div>
@@ -492,12 +529,24 @@
                         <label for="profileSoilType">Primary Soil Type</label>
                         <div class="select-wrapper">
                             <select id="profileSoilType" class="modal-input">
-                                <option value="Medium Black Soil" {% if farm_profile and farm_profile.primary_soil_type == 'Medium Black Soil' %}selected{% endif %}>Medium Black Soil (Regur)</option>
-                                <option value="Deep Black Soil" {% if farm_profile and farm_profile.primary_soil_type == 'Deep Black Soil' %}selected{% endif %}>Deep Black Soil</option>
-                                <option value="Red Loamy Soil" {% if farm_profile and farm_profile.primary_soil_type == 'Red Loamy Soil' %}selected{% endif %}>Red Loamy Soil</option>
-                                <option value="Laterite Soil" {% if farm_profile and farm_profile.primary_soil_type == 'Laterite Soil' %}selected{% endif %}>Laterite Soil</option>
-                                <option value="Coastal Alluvial Soil" {% if farm_profile and farm_profile.primary_soil_type == 'Coastal Alluvial Soil' %}selected{% endif %}>Coastal Alluvial Soil</option>
-                                <option value="Sandy Loam" {% if farm_profile and farm_profile.primary_soil_type == 'Sandy Loam' %}selected{% endif %}>Sandy Loam</option>
+                                <option value="Medium Black Soil" {% if farm_profile and
+                                    farm_profile.primary_soil_type=='Medium Black Soil' %}selected{% endif %}>Medium
+                                    Black Soil (Regur)</option>
+                                <option value="Deep Black Soil" {% if farm_profile and
+                                    farm_profile.primary_soil_type=='Deep Black Soil' %}selected{% endif %}>Deep Black
+                                    Soil</option>
+                                <option value="Red Loamy Soil" {% if farm_profile and
+                                    farm_profile.primary_soil_type=='Red Loamy Soil' %}selected{% endif %}>Red Loamy
+                                    Soil</option>
+                                <option value="Laterite Soil" {% if farm_profile and
+                                    farm_profile.primary_soil_type=='Laterite Soil' %}selected{% endif %}>Laterite Soil
+                                </option>
+                                <option value="Coastal Alluvial Soil" {% if farm_profile and
+                                    farm_profile.primary_soil_type=='Coastal Alluvial Soil' %}selected{% endif %}>
+                                    Coastal Alluvial Soil</option>
+                                <option value="Sandy Loam" {% if farm_profile and
+                                    farm_profile.primary_soil_type=='Sandy Loam' %}selected{% endif %}>Sandy Loam
+                                </option>
                             </select>
                         </div>
                     </div>
@@ -506,11 +555,21 @@
                         <label for="profileIrrigation">Irrigation Facility</label>
                         <div class="select-wrapper">
                             <select id="profileIrrigation" class="modal-input">
-                                <option value="Borewell / Tube Well" {% if farm_profile and farm_profile.irrigation_source == 'Borewell / Tube Well' %}selected{% endif %}>Borewell / Tube Well</option>
-                                <option value="Canal Irrigation" {% if farm_profile and farm_profile.irrigation_source == 'Canal Irrigation' %}selected{% endif %}>Canal Irrigation (River/Dam)</option>
-                                <option value="Rainfed (Monsoon Only)" {% if farm_profile and farm_profile.irrigation_source == 'Rainfed (Monsoon Only)' %}selected{% endif %}>Rainfed (Monsoon Only)</option>
-                                <option value="Drip / Sprinkler" {% if farm_profile and farm_profile.irrigation_source == 'Drip / Sprinkler' %}selected{% endif %}>Drip / Sprinkler System</option>
-                                <option value="Open Well / Farm Pond" {% if farm_profile and farm_profile.irrigation_source == 'Open Well / Farm Pond' %}selected{% endif %}>Open Well / Farm Pond</option>
+                                <option value="Borewell / Tube Well" {% if farm_profile and
+                                    farm_profile.irrigation_source=='Borewell / Tube Well' %}selected{% endif %}>
+                                    Borewell / Tube Well</option>
+                                <option value="Canal Irrigation" {% if farm_profile and
+                                    farm_profile.irrigation_source=='Canal Irrigation' %}selected{% endif %}>Canal
+                                    Irrigation (River/Dam)</option>
+                                <option value="Rainfed (Monsoon Only)" {% if farm_profile and
+                                    farm_profile.irrigation_source=='Rainfed (Monsoon Only)' %}selected{% endif %}>
+                                    Rainfed (Monsoon Only)</option>
+                                <option value="Drip / Sprinkler" {% if farm_profile and
+                                    farm_profile.irrigation_source=='Drip / Sprinkler' %}selected{% endif %}>Drip /
+                                    Sprinkler System</option>
+                                <option value="Open Well / Farm Pond" {% if farm_profile and
+                                    farm_profile.irrigation_source=='Open Well / Farm Pond' %}selected{% endif %}>Open
+                                    Well / Farm Pond</option>
                             </select>
                         </div>
                     </div>
@@ -518,7 +577,8 @@
                     <div id="farmProfileAlert" class="modal-msg" style="display:none; margin-top: 1rem;"></div>
 
                     <div class="modal-footer" style="margin-top: 1.5rem;">
-                        <button type="button" class="btn-secondary-link" onclick="toggleFarmProfileModal()">Cancel</button>
+                        <button type="button" class="btn-secondary-link"
+                            onclick="toggleFarmProfileModal()">Cancel</button>
                         <button type="submit" class="btn-modal-action" id="btnSaveFarmProfile">💾 Save to MySQL</button>
                     </div>
                 </form>
@@ -527,17 +587,14 @@
     </div>
 
     <!-- Hidden User Session Config -->
-    <div id="userSessionMeta"
-         data-user-id="{{ session.get('user_id', '') }}"
-         data-user-name="{{ session.get('user_name', '') }}"
-         data-user-role="{{ session.get('user_role', '') }}"
-         data-user-lang="{{ session.get('user_lang', '') }}"
-         data-user-district="{{ session.get('user_district', '') }}"
-         data-farm-area="{{ farm_profile.land_area if farm_profile and farm_profile.land_area else '' }}"
-         data-farm-unit="{{ farm_profile.land_unit if farm_profile and farm_profile.land_unit else 'Hectares' }}"
-         data-soil-type="{{ farm_profile.primary_soil_type if farm_profile and farm_profile.primary_soil_type else '' }}"
-         data-irrigation="{{ farm_profile.irrigation_source if farm_profile and farm_profile.irrigation_source else '' }}"
-         style="display: none;"></div>
+    <div id="userSessionMeta" data-user-id="{{ session.get('user_id', '') }}"
+        data-user-name="{{ session.get('user_name', '') }}" data-user-role="{{ session.get('user_role', '') }}"
+        data-user-lang="{{ session.get('user_lang', '') }}" data-user-district="{{ session.get('user_district', '') }}"
+        data-farm-area="{{ farm_profile.land_area if farm_profile and farm_profile.land_area else '' }}"
+        data-farm-unit="{{ farm_profile.land_unit if farm_profile and farm_profile.land_unit else 'Hectares' }}"
+        data-soil-type="{{ farm_profile.primary_soil_type if farm_profile and farm_profile.primary_soil_type else '' }}"
+        data-irrigation="{{ farm_profile.irrigation_source if farm_profile and farm_profile.irrigation_source else '' }}"
+        style="display: none;"></div>
 
     <!-- Translations & Application Scripts -->
     <script src="/static/translations.js?v=2"></script>
