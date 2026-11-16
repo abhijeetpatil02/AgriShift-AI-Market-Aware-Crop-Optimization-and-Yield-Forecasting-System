@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign In — AgriPredict AI Crop Advisor</title>
-    <!-- Google Fonts -->
+    <!-- Google Fo nts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/static/style.css">
     <link rel="stylesheet" href="/static/auth.css">
 </head>
+
 <body class="auth-page-body">
     <!-- Top Header -->
     <header class="app-header">
@@ -22,7 +26,7 @@
                     <p class="tagline">Market-Aware & Soil-Specific Crop Optimization System</p>
                 </div>
             </div>
-            
+
             <div class="header-actions">
                 <a href="/signup" class="btn-secondary-link">Create Account</a>
             </div>
@@ -36,8 +40,9 @@
             <div class="auth-info-panel">
                 <div class="panel-badge">🚀 Smart Agriculture</div>
                 <h2>AI-Powered Crop Recommendation & Yield Prediction</h2>
-                <p class="panel-subtitle">Sign in to access your agricultural insights, personalized soil models, and previous harvest records.</p>
-                
+                <p class="panel-subtitle">Sign in to access your agricultural insights, personalized soil models, and
+                    previous harvest records.</p>
+
                 <div class="features-list">
                     <div class="feature-item">
                         <span class="feat-icon">🌾</span>
@@ -93,7 +98,8 @@
                         <label for="email">Email address <span class="req">*</span></label>
                         <div class="input-with-icon">
                             <span class="input-icon">✉️</span>
-                            <input type="email" id="email" name="email" required placeholder="farmer@agrishift.in" autocomplete="email" value="{{ request.form.email if request.form else '' }}">
+                            <input type="email" id="email" name="email" required placeholder="farmer@agrishift.in"
+                                autocomplete="email" value="{{ request.form.email if request.form else '' }}">
                         </div>
                     </div>
 
@@ -104,8 +110,11 @@
                         </div>
                         <div class="input-with-icon">
                             <span class="input-icon">🔒</span>
-                            <input type="password" id="password" name="password" required placeholder="••••••••" autocomplete="current-password">
-                            <button type="button" class="btn-toggle-pwd" onclick="togglePasswordVisibility('password', this)" title="Show/Hide Password">👁️</button>
+                            <input type="password" id="password" name="password" required placeholder="••••••••"
+                                autocomplete="current-password">
+                            <button type="button" class="btn-toggle-pwd"
+                                onclick="togglePasswordVisibility('password', this)"
+                                title="Show/Hide Password">👁️</button>
                         </div>
                     </div>
 
@@ -205,4 +214,5 @@
         }
     </script>
 </body>
+
 </html>
